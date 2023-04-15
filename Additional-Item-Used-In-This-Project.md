@@ -1,4 +1,5 @@
 **On this page, I am going to list all the parts used in this project:**
+
 _Note, the # within each () is the amount of of said item purchased_
 ***
 <p align="center">
