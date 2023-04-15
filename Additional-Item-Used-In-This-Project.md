@@ -27,5 +27,5 @@ _Note, the # within each () is the amount of of said item purchased_
 _Some items I already had before starting the project, but this is an estimate of how much it costs to make from scratch._
 
 <p align="center">
-  <img width="460" height="300" src="https://user-images.githubusercontent.com/89352294/232253245-b5ae697d-8f9c-4fc5-aef5-f08a534722f6.jpg">
+  <img width="460" height="300" src="https://user-images.githubusercontent.com/89352294/232253303-6d5aed97-0b15-421d-8c75-3db2579f91cb.jpg">
 </p>
