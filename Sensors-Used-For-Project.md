@@ -1,3 +1,4 @@
+# Sensors Used For Project
 At the beginning of this project, I had intended to use a touch sensor that the foosball could land on (As seen in the picture below).
 <p align="center">
   <img width="400" height="300" src="https://user-images.githubusercontent.com/89352294/232252213-a93b38f0-f5b2-4b8b-a5b4-9f5b792f4746.png">
