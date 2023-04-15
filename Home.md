@@ -1,8 +1,9 @@
 # **Welcome to the FoosballSensor_IndProject23 wiki!**
+<p align="center">
+  <img width="460" height="300" src="https://user-images.githubusercontent.com/89352294/232250856-65163c73-4800-40e8-9ee7-25a7aa7f81cc.jpg">
+</p>
 
-![foosball](https://user-images.githubusercontent.com/89352294/232250856-65163c73-4800-40e8-9ee7-25a7aa7f81cc.jpg)
-
-## **On this first page, I will share a Table of Contents on what each of the topics in this Wiki:**
+## **On this Home page, I will share a Table of Contents for this Wiki:**
 
 1. Written Proposal
 2. Sensor Used For Project
