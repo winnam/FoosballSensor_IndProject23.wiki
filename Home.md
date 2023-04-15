@@ -7,13 +7,17 @@
 
 <p align="center">
 1. Written Proposal
-
+</p>
+<p align="center">
 2. Sensor Used For Project
-
+</p>
+<p align="center">
 3. Additional Items Purchased for Project
-
+</p>
+<p align="center">
 4. Writing Code for Teams
-
+</p>
+<p align="center">
 5. Final Result
 </p>
 
