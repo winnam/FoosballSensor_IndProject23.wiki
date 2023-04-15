@@ -3,23 +3,23 @@
 _Note, the # within each () is the amount of of said item purchased_
 ***
 
-Adafruit Industries IR Break Beam Sensors (2)
+* Adafruit Industries IR Break Beam Sensors (2)
 
-Keyestudio 1602 LCD (2)
+* Keyestudio 1602 LCD (2)
 
-Breadboards (2 normal, 2 small)
+* Breadboards (2 normal, 2 small)
 
-Buttons (2)
+* Buttons (2)
 
-Buzzer (2)
+* Buzzer (2)
 
-Wires
+* Wires
 
-Arduino Uno (2)
+* Arduino Uno (2)
 
-Foosball Table (1)
+* Foosball Table (1)
 
-5V Power Supply (1)
+* 5V Power Supply (1)
 
 
 **Total Cost: ~$190**
