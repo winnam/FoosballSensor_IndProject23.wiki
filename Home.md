@@ -19,6 +19,8 @@
 </p>
 <p align="center">
 5. Final Result
+<p align="center">
+6. Power Reduction
 </p>
 
 
