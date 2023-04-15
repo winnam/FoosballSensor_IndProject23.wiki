@@ -1,0 +1,17 @@
+**On this page, I am going to list all the parts used in this project:**
+_Note, the # within each () is the amount of of said item purchased_
+***
+
+Adafruit Industries IR Break Beam Sensors (2)
+Keyestudio 1602 LCD (2)
+Breadboards (2 normal, 2 small)
+Buttons (2)
+Buzzer (2)
+Wires
+Arduino Uno (2)
+Foosball Table (1)
+5V Power Supply (1)
+
+**Total Cost: ~$190**
+
+_Some items I already had before starting the project, but this is an estimate of how much it costs to make from scratch._
