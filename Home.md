@@ -5,10 +5,12 @@
 
 ## **On this Home page, I will share a Table of Contents for this Wiki:**
 
+<p align="center">
 1. Written Proposal
 2. Sensor Used For Project
 3. Additional Items Purchased for Project
 4. Writing Code for Teams
 5. Final Result
+</p>
 
 
