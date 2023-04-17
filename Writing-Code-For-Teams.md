@@ -6,4 +6,6 @@ successAudio() : Turns the buzzer on and off to make a success sound effect, let
 
 resetGame() : Resets the score counter along with the score displayed on the LCD.
 
-goalAudio() : turns the buzzer on to quickly make a noise when a goal is scored.
+goalAudio() : Turns the buzzer on to quickly make a noise when a goal is scored.
+
+counterBreak() : Keeps track of how many times the score is increased. This is used when the IR break beam is detected as broken.
