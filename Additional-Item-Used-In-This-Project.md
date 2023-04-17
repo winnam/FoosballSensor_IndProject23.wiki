@@ -21,7 +21,7 @@ _Note, the # within each () is the amount of of said item purchased_
 
 * 5V Power Supply (1)
 
-* LED Strip (2)
+* WS2812B LED Strip (2)
 
 
 **Total Cost: ~$200**
