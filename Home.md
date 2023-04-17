@@ -18,9 +18,7 @@
 4. Writing Code for Teams
 </p>
 <p align="center">
-5. Final Result
-<p align="center">
-6. Power Reduction
+5. Final Result/Power Reduction
 </p>
 
 
