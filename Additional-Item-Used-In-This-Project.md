@@ -21,8 +21,10 @@ _Note, the # within each () is the amount of of said item purchased_
 
 * 5V Power Supply (1)
 
+* LED Strip (2)
 
-**Total Cost: ~$190**
+
+**Total Cost: ~$200**
 
 _Some items I already had before starting the project, but this is an estimate of how much it costs to make from scratch._
 
