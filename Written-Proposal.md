@@ -1,7 +1,7 @@
 # FoosballSensor_IndProject23
 ## Written Proposal:
 
-For my Individual Project, I would like to modify a foosball table. My plan is to purchase a pre-built foosball table that I can make embedded system additions on.
+For my Individual Project, I would like to modify a foosball table. My plan is to purchase a build-your-own foosball table that I can make embedded system additions on.
 
 
 When players forget to tally their own score, it can cause issues when playing the game along with arguments between competitors. Instead of having players keep track of their own score, I would like to add an automatic scorekeeper in each player’s goal. I am planning to achieve this idea by adding touch sensors that the foosball ball can land on when dropped into the goal. Once the ball hits the sensor, I want to build a code that counts the detected motion as a goal. From there, it would add a tally to the player’s score along with some form of success audio (adding audio such as “SCORE!” with background music). So players know what their score is, I am planning on adding a LCD to each side of the foosball table, with each displaying the score that the player has earned so far. 
