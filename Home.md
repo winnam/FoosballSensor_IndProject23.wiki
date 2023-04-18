@@ -120,6 +120,18 @@ When a goal is scored via the Red team, for example, a buzzer goes off along wit
 
 **Here is a demo of the project working as described above** : 
 
+<p align="center">
+  <img width="500" height="250" src="https://user-images.githubusercontent.com/89352294/232637493-72b30cdd-16a3-423d-a6e4-685c17bbc85e.jpg">
+</p>
+
+<p align="center">
+  <img width="400" height="250" src="https://user-images.githubusercontent.com/89352294/232637543-8d5173af-35b6-4062-aa51-c01acda4a4bd.jpg">
+</p>
+
+<p align="center">
+  <img width="500" height="400" src="https://user-images.githubusercontent.com/89352294/232637590-c8c551d9-ebec-4e0c-88da-d67d26b7469b.jpg">
+</p>
+
 * Practice Game Demo - https://youtube.com/shorts/_0YjGu8OS1Q
 
 * Victory Flash/Reset Demo - https://youtube.com/shorts/jS1jXmsM9Xk
