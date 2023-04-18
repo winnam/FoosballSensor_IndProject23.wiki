@@ -120,6 +120,12 @@ When a goal is scored via the Red team, for example, a buzzer goes off along wit
 
 **Here is a demo of the project working as described above** : 
 
+* Practice Game Demo - https://youtube.com/shorts/_0YjGu8OS1Q
+
+* Victory Flash/Reset Demo - https://youtube.com/shorts/jS1jXmsM9Xk
+
+* Score/Reset Button Demo - https://youtube.com/shorts/jnEVVzZplds
+
 **Power Reduction** :
 
 As for power reduction, instead of using both 5V ports on each Arduino, I ended up using one 5V external power supply to run through the entire electronic setup of the table. Also by using an external power supply, my project does not rely on being connected through a laptop once both Arduino have been programmed with their respective codes.
